@@ -1,0 +1,36 @@
+/* responsive */
+@media (max-width: 1300px) {
+    .cols {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    }
+
+    .wide {
+        grid-column: 1 / -1;
+        order: -1;
+    }
+}
+
+@media (max-width: 860px) {
+    .app,
+    .cols {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .sidebar {
+        position: static;
+        height: auto;
+    }
+
+    main {
+        padding: 16px;
+    }
+
+    header {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        justify-items: start;
+    }
+}
+
+
+
